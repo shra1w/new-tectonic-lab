@@ -41,12 +41,8 @@ const breadcrumbs = [
   { name: "Fees", href: "/fees" },
 ];
 
-const TITLE = `Course Fees in Nagpur — ${feeRange} All-Inclusive | TECHTONIC LAB`;
-const DESC = `TECHTONIC LAB course fees, published in full: ${formatINR(
-  49999
-)} for the 6-month Data Analytics and 4-month SAP programmes, ${formatINR(
-  89999
-)} for the 9-month Data Science course. Payable in 3 instalments, no registration or certificate charges.`;
+const TITLE = "Course Fees in Nagpur (₹49,999–₹89,999)";
+const DESC = "Transparent IT course fees in Nagpur: ₹49,999 for Data Analytics & SAP modules, ₹89,999 for Data Science. 3 easy instalments, zero hidden charges.";
 
 const NOT_INCLUDED = [
   "Vendor certification exam fees, paid directly to SAP or Microsoft",

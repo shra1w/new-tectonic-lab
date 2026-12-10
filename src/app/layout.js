@@ -1,5 +1,8 @@
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
+
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_ID || "G-LHGD8PH9P3";
 
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -28,11 +31,11 @@ const body = Figtree({
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Data Analyst, SAP & Data Science Courses in Nagpur | TECHTONIC LAB",
-    template: "%s | TECHTONIC LAB",
+    default: "IT Courses in Nagpur: Data & SAP | Techtonic Lab",
+    template: "%s | Techtonic Lab",
   },
   description:
-    "Job-ready IT courses in Nagpur — Data Analytics, Data Science, and SAP with classroom, online, and weekend batches. Fees ₹49,999. Placement preparation included.",
+    "Job-ready IT courses in Nagpur: Data Analytics (₹49,999), Data Science (₹89,999) & SAP S/4HANA modules. Offline & online batches with placement prep.",
   applicationName: brand.name,
   authors: [{ name: brand.name, url: SITE_URL }],
   creator: brand.name,
@@ -56,9 +59,9 @@ export const metadata = {
     locale: "en_IN",
     url: `${SITE_URL}/`,
     siteName: brand.name,
-    title: "Data Analyst, SAP & Data Science Courses in Nagpur | TECHTONIC LAB",
+    title: "IT Courses in Nagpur: Data & SAP | Techtonic Lab",
     description:
-      "Job-ready IT courses in Nagpur — Data Analytics, Data Science, and SAP with classroom, online, and weekend batches. Fees ₹49,999. Placement preparation included.",
+      "Job-ready IT courses in Nagpur: Data Analytics (₹49,999), Data Science (₹89,999) & SAP S/4HANA modules. Offline & online batches with placement prep.",
     images: [
       {
         url: "/og/homepage.jpg",
@@ -71,9 +74,9 @@ export const metadata = {
   // SEO-06 / SEO-07
   twitter: {
     card: "summary_large_image",
-    title: "Data Analyst, SAP & Data Science Courses in Nagpur | TECHTONIC LAB",
+    title: "IT Courses in Nagpur: Data & SAP | Techtonic Lab",
     description:
-      "Job-ready IT courses in Nagpur — Data Analytics, Data Science, and SAP. Fees ₹49,999. Placement preparation included.",
+      "Job-ready IT courses in Nagpur: Data Analytics (₹49,999), Data Science (₹89,999) & SAP S/4HANA modules. Offline & online batches with placement prep.",
     images: ["/og/homepage.jpg"],
   },
   other: {
@@ -125,6 +128,20 @@ export default function RootLayout({ children }) {
         {/* <WhatsAppFab /> */}
         <CookieBanner />
         <FloatingActions />
+
+        {/* Google Analytics 4 (GA4) */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', '${GA_MEASUREMENT_ID}', { page_path: window.location.pathname });
+          `}
+        </Script>
       </body>
     </html>
   );

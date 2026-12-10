@@ -13,9 +13,8 @@ const breadcrumbs = [
   { name: "SAP Course", href: `/${SLUG}` },
 ];
 
-const TITLE = "SAP Course in Nagpur — MM, FICO, PP/QM & SD on Live S/4HANA";
-const DESC =
-  "SAP S/4HANA training in Nagpur offered as four standalone modules — MM, FICO, PP/QM and SD — each ₹49,999, all-inclusive, with individual live server access, certification guidance and placement preparation.";
+const TITLE = "SAP Course in Nagpur — S/4HANA Training";
+const DESC = "Hands-on SAP S/4HANA training in Nagpur across FICO, MM, SD & PP/QM modules. ₹49,999 per module with live server access & placement support.";
 
 export const metadata = {
   title: TITLE,

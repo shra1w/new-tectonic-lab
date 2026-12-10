@@ -12,6 +12,7 @@ import CtaBand from "./CtaBand";
 import BuyCourseButton from "./BuyCourseButton";
 import { sapModules } from "@/lib/courses";
 import { courses } from "@/lib/site";
+import { sapModuleCourseSchema, faqSchemaFrom } from "@/lib/schema";
 
 export default function SapModulePage({ mod, breadcrumbs }) {
   const sap = courses.find((c) => c?.slug === "sap-course");
@@ -48,8 +49,14 @@ export default function SapModulePage({ mod, breadcrumbs }) {
     },
   ];
 
+  const moduleJsonLd = [sapModuleCourseSchema(mod), faqSchemaFrom(faqs)];
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(moduleJsonLd) }}
+      />
       <PageHero
         breadcrumbs={breadcrumbs}
         eyebrow={`SAP module · ${mod.tagline}`}

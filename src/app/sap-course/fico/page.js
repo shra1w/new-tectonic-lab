@@ -14,22 +14,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "SAP FICO Course in Nagpur — Finance and Controlling",
-  description: "SAP FICO course in Nagpur: configure company codes, general ledger, asset accounting and cost centres on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
+  title: "SAP FICO Course in Nagpur (S/4HANA)",
+  description: "Master SAP FICO in Nagpur on live S/4HANA servers: GL, AP/AR, Asset Accounting & Controlling. Standalone 4-month module at ₹49,999 all-inclusive.",
   alternates: { canonical: `/sap-course/${KEY}` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/sap-course/${KEY}`,
     siteName: "TECHTONIC LAB",
-    title: "SAP FICO Course in Nagpur — Finance and Controlling",
-    description: "SAP FICO course in Nagpur: configure company codes, general ledger, asset accounting and cost centres on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
-    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP FICO Course in Nagpur — Finance and Controlling" }],
+    title: "SAP FICO Course in Nagpur (S/4HANA)",
+    description: "Master SAP FICO in Nagpur on live S/4HANA servers: GL, AP/AR, Asset Accounting & Controlling. Standalone 4-month module at ₹49,999 all-inclusive.",
+    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP FICO Course in Nagpur (S/4HANA)" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP FICO Course in Nagpur — Finance and Controlling",
-    description: "SAP FICO course in Nagpur: configure company codes, general ledger, asset accounting and cost centres on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
+    title: "SAP FICO Course in Nagpur (S/4HANA)",
+    description: "Master SAP FICO in Nagpur on live S/4HANA servers: GL, AP/AR, Asset Accounting & Controlling. Standalone 4-month module at ₹49,999 all-inclusive.",
     images: ["/og/sap-course.jpg"],
   },
 };

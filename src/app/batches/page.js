@@ -19,9 +19,8 @@ const breadcrumbs = [
   { name: "Batches", href: "/batches" },
 ];
 
-const TITLE = "Batch Schedule — Upcoming Course Dates in Nagpur | TECHTONIC LAB";
-const DESC =
-  "Every upcoming Data Analytics, Data Science and SAP batch at TECHTONIC LAB Nagpur — start dates, timings, mode, campus and seats remaining. Published in advance.";
+const TITLE = "Upcoming Batch Schedule in Nagpur";
+const DESC = "Check upcoming Data Analytics, Data Science & SAP batch dates in Nagpur — timings, weekday/weekend modes, campus location & seats remaining.";
 
 const faqs = [
   {

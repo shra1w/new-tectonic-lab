@@ -21,9 +21,8 @@ const breadcrumbs = [
   { name: "Contact", href: "/connect-with-us" },
 ];
 
-const TITLE = "Contact TECHTONIC LAB — Nagpur IT Training Institute";
-const DESC =
-  "Contact TECHTONIC LAB in Nagpur — Manish Nagar head office and Vasudev Nagar branch. Call +91 87660 69947 or email admin@techtoniccorporate.com to book a free consultation.";
+const TITLE = "Contact Us — Manish & Vasudev Nagar";
+const DESC = "Visit Techtonic Lab in Manish Nagar or Vasudev Nagar, Nagpur. Call +91 87660 69947 or email admin@techtoniccorporate.com for a free career consultation.";
 
 const faqs = [
   {

@@ -18,7 +18,7 @@ export default function ImageSlot({
       <div className={`relative overflow-hidden ${rounded} ${className}`}>
         <Image
           src={src}
-          alt={alt}
+          alt={alt || note || "TECHTONIC LAB Nagpur"}
           fill
           sizes={sizes}
           priority={priority}

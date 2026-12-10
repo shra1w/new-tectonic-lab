@@ -8,8 +8,8 @@ const breadcrumbs = [
   { name: "Terms of service", href: "/terms-of-service" },
 ];
 
-const TITLE = "Terms of Service — TECHTONIC LAB";
-const DESC = "Terms governing enrolment at TECHTONIC LAB: fees, refunds, placement assistance, attendance, server access and use of course material.";
+const TITLE = "Terms of Service";
+const DESC = "Terms governing enrolment at Techtonic Lab Nagpur: fees, refunds, placement assistance, attendance, S/4HANA server access and course material.";
 
 export const metadata = {
   title: TITLE,

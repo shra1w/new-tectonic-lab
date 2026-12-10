@@ -14,22 +14,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "SAP MM Course in Nagpur — Materials Management",
-  description: "SAP MM course in Nagpur: configure the full procure-to-pay cycle — master data, purchase orders, goods receipt and invoice verification — on live S/4HANA.",
+  title: "SAP MM Course in Nagpur (S/4HANA)",
+  description: "SAP MM training in Nagpur covering the full procure-to-pay cycle, master data, POs & invoice verification on live S/4HANA. ₹49,999 all-inclusive.",
   alternates: { canonical: `/sap-course/${KEY}` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/sap-course/${KEY}`,
     siteName: "TECHTONIC LAB",
-    title: "SAP MM Course in Nagpur — Materials Management",
-    description: "SAP MM course in Nagpur: configure the full procure-to-pay cycle — master data, purchase orders, goods receipt and invoice verification — on live S/4HANA.",
-    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP MM Course in Nagpur — Materials Management" }],
+    title: "SAP MM Course in Nagpur (S/4HANA)",
+    description: "SAP MM training in Nagpur covering the full procure-to-pay cycle, master data, POs & invoice verification on live S/4HANA. ₹49,999 all-inclusive.",
+    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP MM Course in Nagpur (S/4HANA)" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP MM Course in Nagpur — Materials Management",
-    description: "SAP MM course in Nagpur: configure the full procure-to-pay cycle — master data, purchase orders, goods receipt and invoice verification — on live S/4HANA.",
+    title: "SAP MM Course in Nagpur (S/4HANA)",
+    description: "SAP MM training in Nagpur covering the full procure-to-pay cycle, master data, POs & invoice verification on live S/4HANA. ₹49,999 all-inclusive.",
     images: ["/og/sap-course.jpg"],
   },
 };

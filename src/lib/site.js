@@ -1,7 +1,10 @@
 import { soonestBatchByCourse } from "./content";
 
-// Trailing slash stripped so `${SITE_URL}/path` never becomes "//path".
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://techtoniccorporate.com").replace(/\/+$/, "");
+// Trailing slash stripped and apex normalised to www so canonicals, sitemap,
+// robots.txt and JSON-LD always match the live 308 redirect host.
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.techtoniccorporate.com")
+  .replace(/^https?:\/\/techtoniccorporate\.com/i, "https://www.techtoniccorporate.com")
+  .replace(/\/+$/, "");
 
 /* Batch dates are never hand-typed on a course. `_soonest(slug)` reads the
    soonest upcoming batch from the pattern-driven schedule (see content.js),

@@ -15,22 +15,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "SAP Course Syllabus in Nagpur — FICO, MM, SD, PP/QM",
-  description: "The complete SAP course syllabus: S/4HANA foundations, FICO, MM, SD and PP/QM configuration, with hours, topics and the scenario built in each module.",
+  title: "SAP Course Syllabus (FICO, MM, SD, PP)",
+  description: "Detailed SAP S/4HANA syllabus covering FICO, MM, SD & PP/QM configuration, training hours, topics, and real enterprise scenarios built per module.",
   alternates: { canonical: `/${SLUG}/syllabus` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/${SLUG}/syllabus`,
     siteName: "TECHTONIC LAB",
-    title: "SAP Course Syllabus in Nagpur — FICO, MM, SD, PP/QM",
-    description: "The complete SAP course syllabus: S/4HANA foundations, FICO, MM, SD and PP/QM configuration, with hours, topics and the scenario built in each module.",
-    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP Course Syllabus in Nagpur — FICO, MM, SD, PP/QM" }],
+    title: "SAP Course Syllabus (FICO, MM, SD, PP)",
+    description: "Detailed SAP S/4HANA syllabus covering FICO, MM, SD & PP/QM configuration, training hours, topics, and real enterprise scenarios built per module.",
+    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP Course Syllabus (FICO, MM, SD, PP)" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP Course Syllabus in Nagpur — FICO, MM, SD, PP/QM",
-    description: "The complete SAP course syllabus: S/4HANA foundations, FICO, MM, SD and PP/QM configuration, with hours, topics and the scenario built in each module.",
+    title: "SAP Course Syllabus (FICO, MM, SD, PP)",
+    description: "Detailed SAP S/4HANA syllabus covering FICO, MM, SD & PP/QM configuration, training hours, topics, and real enterprise scenarios built per module.",
     images: ["/og/sap-course.jpg"],
   },
 };
@@ -41,8 +41,8 @@ export default function Page() {
   const jsonLd = [
     webPageSchema({
       path: `/${SLUG}/syllabus`,
-      name: "SAP Course Syllabus in Nagpur — FICO, MM, SD, PP/QM",
-      description: "The complete SAP course syllabus: S/4HANA foundations, FICO, MM, SD and PP/QM configuration, with hours, topics and the scenario built in each module.",
+      name: "SAP Course Syllabus (FICO, MM, SD, PP)",
+      description: "Detailed SAP S/4HANA syllabus covering FICO, MM, SD & PP/QM configuration, training hours, topics, and real enterprise scenarios built per module.",
     }),
     breadcrumbSchema(breadcrumbs),
     syllabusSchema(course, detail),

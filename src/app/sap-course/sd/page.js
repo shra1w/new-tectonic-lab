@@ -15,22 +15,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "SAP SD Course in Nagpur — Sales and Distribution",
-  description: "SAP SD course in Nagpur: configure order-to-cash from sales area design through pricing, delivery, billing and returns on live S/4HANA server access.",
+  title: "SAP SD Course in Nagpur (S/4HANA)",
+  description: "Learn SAP SD in Nagpur: configure order-to-cash, pricing, delivery, billing & returns on live S/4HANA server access. ₹49,999 all-inclusive.",
   alternates: { canonical: `/sap-course/${KEY}` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/sap-course/${KEY}`,
     siteName: "TECHTONIC LAB",
-    title: "SAP SD Course in Nagpur — Sales and Distribution",
-    description: "SAP SD course in Nagpur: configure order-to-cash from sales area design through pricing, delivery, billing and returns on live S/4HANA server access.",
-    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP SD Course in Nagpur — Sales and Distribution" }],
+    title: "SAP SD Course in Nagpur (S/4HANA)",
+    description: "Learn SAP SD in Nagpur: configure order-to-cash, pricing, delivery, billing & returns on live S/4HANA server access. ₹49,999 all-inclusive.",
+    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP SD Course in Nagpur (S/4HANA)" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP SD Course in Nagpur — Sales and Distribution",
-    description: "SAP SD course in Nagpur: configure order-to-cash from sales area design through pricing, delivery, billing and returns on live S/4HANA server access.",
+    title: "SAP SD Course in Nagpur (S/4HANA)",
+    description: "Learn SAP SD in Nagpur: configure order-to-cash, pricing, delivery, billing & returns on live S/4HANA server access. ₹49,999 all-inclusive.",
     images: ["/og/sap-course.jpg"],
   },
 };

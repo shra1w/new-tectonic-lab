@@ -15,22 +15,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "Data Analyst Course Syllabus in Nagpur — Full Module List",
-  description: "The complete data analyst course syllabus: seven modules covering Excel, SQL, Python, statistics, Power BI and Tableau, with hours, tools and projects for each.",
+  title: "Data Analytics Course Syllabus Nagpur",
+  description: "Full 7-module Data Analyst syllabus: Excel, SQL, Python, Statistics, Power BI & Tableau with hours, tools, and portfolio projects for each module.",
   alternates: { canonical: `/${SLUG}/syllabus` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/${SLUG}/syllabus`,
     siteName: "TECHTONIC LAB",
-    title: "Data Analyst Course Syllabus in Nagpur — Full Module List",
-    description: "The complete data analyst course syllabus: seven modules covering Excel, SQL, Python, statistics, Power BI and Tableau, with hours, tools and projects for each.",
-    images: [{ url: "/og/data-analytics-course.jpg", width: 1200, height: 630, alt: "Data Analyst Course Syllabus in Nagpur — Full Module List" }],
+    title: "Data Analytics Course Syllabus Nagpur",
+    description: "Full 7-module Data Analyst syllabus: Excel, SQL, Python, Statistics, Power BI & Tableau with hours, tools, and portfolio projects for each module.",
+    images: [{ url: "/og/data-analytics-course.jpg", width: 1200, height: 630, alt: "Data Analytics Course Syllabus Nagpur" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Data Analyst Course Syllabus in Nagpur — Full Module List",
-    description: "The complete data analyst course syllabus: seven modules covering Excel, SQL, Python, statistics, Power BI and Tableau, with hours, tools and projects for each.",
+    title: "Data Analytics Course Syllabus Nagpur",
+    description: "Full 7-module Data Analyst syllabus: Excel, SQL, Python, Statistics, Power BI & Tableau with hours, tools, and portfolio projects for each module.",
     images: ["/og/data-analytics-course.jpg"],
   },
 };
@@ -41,8 +41,8 @@ export default function Page() {
   const jsonLd = [
     webPageSchema({
       path: `/${SLUG}/syllabus`,
-      name: "Data Analyst Course Syllabus in Nagpur — Full Module List",
-      description: "The complete data analyst course syllabus: seven modules covering Excel, SQL, Python, statistics, Power BI and Tableau, with hours, tools and projects for each.",
+      name: "Data Analytics Course Syllabus Nagpur",
+      description: "Full 7-module Data Analyst syllabus: Excel, SQL, Python, Statistics, Power BI & Tableau with hours, tools, and portfolio projects for each module.",
     }),
     breadcrumbSchema(breadcrumbs),
     syllabusSchema(course, detail),

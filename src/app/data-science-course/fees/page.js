@@ -15,22 +15,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "Data Science Course Fees in Nagpur — ₹89,999 All-Inclusive",
-  description: "Data science course fees in Nagpur: ₹89,999 for the full 9-month programme, EMI at ₹15,000 per month. No registration, examination or certificate charges.",
+  title: "Data Science Course Fees in Nagpur",
+  description: "Data Science course fees in Nagpur: ₹89,999 all-inclusive for 9 months (EMI from ₹15,000/mo). Covers projects, mentorship & placement prep.",
   alternates: { canonical: `/${SLUG}/fees` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/${SLUG}/fees`,
     siteName: "TECHTONIC LAB",
-    title: "Data Science Course Fees in Nagpur — ₹89,999 All-Inclusive",
-    description: "Data science course fees in Nagpur: ₹89,999 for the full 9-month programme, EMI at ₹15,000 per month. No registration, examination or certificate charges.",
-    images: [{ url: "/og/data-science-course.jpg", width: 1200, height: 630, alt: "Data Science Course Fees in Nagpur — ₹89,999 All-Inclusive" }],
+    title: "Data Science Course Fees in Nagpur",
+    description: "Data Science course fees in Nagpur: ₹89,999 all-inclusive for 9 months (EMI from ₹15,000/mo). Covers projects, mentorship & placement prep.",
+    images: [{ url: "/og/data-science-course.jpg", width: 1200, height: 630, alt: "Data Science Course Fees in Nagpur" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Data Science Course Fees in Nagpur — ₹89,999 All-Inclusive",
-    description: "Data science course fees in Nagpur: ₹89,999 for the full 9-month programme, EMI at ₹15,000 per month. No registration, examination or certificate charges.",
+    title: "Data Science Course Fees in Nagpur",
+    description: "Data Science course fees in Nagpur: ₹89,999 all-inclusive for 9 months (EMI from ₹15,000/mo). Covers projects, mentorship & placement prep.",
     images: ["/og/data-science-course.jpg"],
   },
 };
@@ -41,8 +41,8 @@ export default function Page() {
   const jsonLd = [
     webPageSchema({
       path: `/${SLUG}/fees`,
-      name: "Data Science Course Fees in Nagpur — ₹89,999 All-Inclusive",
-      description: "Data science course fees in Nagpur: ₹89,999 for the full 9-month programme, EMI at ₹15,000 per month. No registration, examination or certificate charges.",
+      name: "Data Science Course Fees in Nagpur",
+      description: "Data Science course fees in Nagpur: ₹89,999 all-inclusive for 9 months (EMI from ₹15,000/mo). Covers projects, mentorship & placement prep.",
     }),
     breadcrumbSchema(breadcrumbs),
     offerSchema(course),

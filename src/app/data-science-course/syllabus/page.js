@@ -15,22 +15,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "Data Science Course Syllabus in Nagpur — Full Module List",
-  description: "The complete data science course syllabus: Python, pandas, statistics, machine learning and deployment, with hours, tools and projects for every module.",
+  title: "Data Science Course Syllabus Nagpur",
+  description: "Complete 9-month Data Science syllabus: Python, Pandas, Machine Learning, Deep Learning, NLP & GenAI with real-world deployment projects.",
   alternates: { canonical: `/${SLUG}/syllabus` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/${SLUG}/syllabus`,
     siteName: "TECHTONIC LAB",
-    title: "Data Science Course Syllabus in Nagpur — Full Module List",
-    description: "The complete data science course syllabus: Python, pandas, statistics, machine learning and deployment, with hours, tools and projects for every module.",
-    images: [{ url: "/og/data-science-course.jpg", width: 1200, height: 630, alt: "Data Science Course Syllabus in Nagpur — Full Module List" }],
+    title: "Data Science Course Syllabus Nagpur",
+    description: "Complete 9-month Data Science syllabus: Python, Pandas, Machine Learning, Deep Learning, NLP & GenAI with real-world deployment projects.",
+    images: [{ url: "/og/data-science-course.jpg", width: 1200, height: 630, alt: "Data Science Course Syllabus Nagpur" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Data Science Course Syllabus in Nagpur — Full Module List",
-    description: "The complete data science course syllabus: Python, pandas, statistics, machine learning and deployment, with hours, tools and projects for every module.",
+    title: "Data Science Course Syllabus Nagpur",
+    description: "Complete 9-month Data Science syllabus: Python, Pandas, Machine Learning, Deep Learning, NLP & GenAI with real-world deployment projects.",
     images: ["/og/data-science-course.jpg"],
   },
 };
@@ -41,8 +41,8 @@ export default function Page() {
   const jsonLd = [
     webPageSchema({
       path: `/${SLUG}/syllabus`,
-      name: "Data Science Course Syllabus in Nagpur — Full Module List",
-      description: "The complete data science course syllabus: Python, pandas, statistics, machine learning and deployment, with hours, tools and projects for every module.",
+      name: "Data Science Course Syllabus Nagpur",
+      description: "Complete 9-month Data Science syllabus: Python, Pandas, Machine Learning, Deep Learning, NLP & GenAI with real-world deployment projects.",
     }),
     breadcrumbSchema(breadcrumbs),
     syllabusSchema(course, detail),

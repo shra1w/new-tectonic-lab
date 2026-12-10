@@ -298,6 +298,56 @@ export function courseSchemaFor(slug) {
   return courseSchemas().find((c) => c.url === `${SITE_URL}/${slug}`);
 }
 
+/** Standalone Course + Offer schema for individual SAP S/4HANA module pages. */
+export function sapModuleCourseSchema(mod) {
+  const sap = courses.find((c) => c.slug === "sap-course");
+  const feeNumeric = String(mod?.fee || sap?.feeNumeric || "49999").replace(/[^\d]/g, "") || "49999";
+  const sapInstructors = faculty
+    .filter((f) => Array.isArray(f.teaches) && f.teaches.includes("SAP"))
+    .map((f) => ({ "@type": "Person", name: f.name }));
+
+  return {
+    "@context": "https://schema.org",
+    "@type": "Course",
+    name: mod.fullName || `${mod.name} Course in Nagpur`,
+    description: `${mod.summary} Standalone SAP S/4HANA module at ₹${Number(feeNumeric).toLocaleString("en-IN")} all-inclusive with live server access.`,
+    provider: {
+      "@type": "EducationalOrganization",
+      "@id": ORG_ID,
+      name: brand.name,
+      sameAs: `${SITE_URL}/`,
+    },
+    url: `${SITE_URL}/sap-course/${mod.slug}`,
+    courseCode: `TL-SAP-${String(mod.slug || "").toUpperCase()}`,
+    educationalLevel: "Beginner to intermediate",
+    teaches: Array.isArray(mod.topics) ? mod.topics : [],
+    inLanguage: "en",
+    timeRequired: "P4M",
+    hasCourseInstance: {
+      "@type": "CourseInstance",
+      courseMode: ["Onsite", "Blended", "Online"],
+      location: {
+        "@type": "Place",
+        name: `${brand.name}, ${offices[0].area}`,
+        address: `${offices[0].street}, ${offices[0].locality}, ${offices[0].region}`,
+      },
+      ...(sap?.startDateISO ? { startDate: sap.startDateISO } : {}),
+      ...(sap?.endDateISO ? { endDate: sap.endDateISO } : {}),
+      courseWorkload: "P4M",
+      ...(sapInstructors.length ? { instructor: sapInstructors } : {}),
+    },
+    offers: {
+      "@type": "Offer",
+      category: "Paid course",
+      price: feeNumeric,
+      priceCurrency: "INR",
+      ...(sap?.endDateISO ? { priceValidUntil: sap.endDateISO } : {}),
+      availability: "https://schema.org/InStock",
+      url: `${SITE_URL}/sap-course/${mod.slug}`,
+    },
+  };
+}
+
 /** Syllabus pages get a Syllabus-flavoured Course block with hasPart modules. */
 export function syllabusSchema(course, detail) {
   return {

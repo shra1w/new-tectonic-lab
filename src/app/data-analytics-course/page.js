@@ -13,9 +13,8 @@ const breadcrumbs = [
   { name: "Data Analyst Course", href: `/${SLUG}` },
 ];
 
-const TITLE = "Data Analyst Course in Nagpur — 6 Months, SQL, Power BI, Python";
-const DESC =
-  "6-month data analyst course in Nagpur covering SQL, Power BI, Tableau, Python and applied statistics. Fees ₹49,999, all-inclusive. Classroom, online and weekend batches with corporate grooming and placement preparation.";
+const TITLE = "Data Analytics Course in Nagpur (6 Mo)";
+const DESC = "Join our 6-month offline & online Data Analyst course in Nagpur. Learn SQL, Power BI, Tableau & Python for ₹49,999 with placement preparation.";
 
 export const metadata = {
   title: TITLE,

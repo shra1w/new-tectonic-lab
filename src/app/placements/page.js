@@ -19,9 +19,8 @@ const breadcrumbs = [
   { name: "Placements", href: "/placements" },
 ];
 
-const TITLE = "Placements at TECHTONIC LAB — Alumni and Hiring Records";
-const DESC =
-  "Named placement records for TECHTONIC LAB alumni across Data Analytics, Data Science and SAP courses in Nagpur. Roles, programmes and batch-wise outcomes, shared with consent.";
+const TITLE = "Alumni Placements & Hiring Records";
+const DESC = "Verified placement records for Techtonic Lab Nagpur alumni across Data Analytics, Data Science & SAP roles — batch-wise outcomes and hiring partners.";
 
 const faqs = [
   {

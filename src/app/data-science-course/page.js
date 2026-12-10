@@ -13,9 +13,8 @@ const breadcrumbs = [
   { name: "Data Science Course", href: `/${SLUG}` },
 ];
 
-const TITLE = "Data Science Course in Nagpur — 9 Months, ML, Deep Learning & GenAI";
-const DESC =
-  "9-month data science course in Nagpur covering Python, machine learning, deep learning, NLP, computer vision and Generative AI/LLMs, with model deployment and a capstone. Fees ₹89,999. Classroom, online and weekend batches.";
+const TITLE = "Data Science Course in Nagpur (9 Mo)";
+const DESC = "9-month Data Science course in Nagpur covering Python, ML, Deep Learning & GenAI with capstone projects. Fees ₹89,999, offline & weekend batches.";
 
 export const metadata = {
   title: TITLE,

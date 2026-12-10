@@ -8,8 +8,8 @@ const breadcrumbs = [
   { name: "Privacy policy", href: "/privacy-policy" },
 ];
 
-const TITLE = "Privacy Policy — TECHTONIC LAB";
-const DESC = "How TECHTONIC LAB collects, uses and retains personal data, your rights under India's DPDP Act 2023, and how to contact our grievance officer.";
+const TITLE = "Privacy Policy";
+const DESC = "How Techtonic Lab collects, uses and retains personal data, your rights under India's DPDP Act 2023, and how to contact our grievance officer.";
 
 export const metadata = {
   title: TITLE,

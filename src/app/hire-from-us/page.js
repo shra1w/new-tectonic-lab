@@ -27,9 +27,8 @@ const breadcrumbs = [
   { name: "Hire from us", href: "/hire-from-us" },
 ];
 
-const TITLE = "Hire from TECHTONIC LAB — Nagpur Analytics and SAP Talent";
-const DESC =
-  "Hire Data Analytics, Data Science and SAP candidates from TECHTONIC LAB in Nagpur. Interview-ready, four documented portfolio projects each, no placement fee for employers.";
+const TITLE = "Hire Data & SAP Talent in Nagpur";
+const DESC = "Hire interview-ready Data Analytics, Data Science & SAP candidates from Techtonic Lab Nagpur. 4 portfolio projects each, zero employer placement fee.";
 
 const ICONS = {
   shortlist: LuUsersRound,

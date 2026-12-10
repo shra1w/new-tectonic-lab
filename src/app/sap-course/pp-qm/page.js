@@ -14,22 +14,22 @@ const breadcrumbs = [
 ];
 
 export const metadata = {
-  title: "SAP PP/QM Course in Nagpur — Production and Quality",
-  description: "SAP PP/QM course in Nagpur: BOMs, routings, MRP, production orders and quality inspection on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
+  title: "SAP PP/QM Course in Nagpur (S/4HANA)",
+  description: "SAP PP/QM course in Nagpur covering BOMs, routings, MRP, production orders & quality inspection on live S/4HANA. Standalone module at ₹49,999.",
   alternates: { canonical: `/sap-course/${KEY}` },
   openGraph: {
     type: "website",
     locale: "en_IN",
     url: `${SITE_URL}/sap-course/${KEY}`,
     siteName: "TECHTONIC LAB",
-    title: "SAP PP/QM Course in Nagpur — Production and Quality",
-    description: "SAP PP/QM course in Nagpur: BOMs, routings, MRP, production orders and quality inspection on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
-    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP PP/QM Course in Nagpur — Production and Quality" }],
+    title: "SAP PP/QM Course in Nagpur (S/4HANA)",
+    description: "SAP PP/QM course in Nagpur covering BOMs, routings, MRP, production orders & quality inspection on live S/4HANA. Standalone module at ₹49,999.",
+    images: [{ url: "/og/sap-course.jpg", width: 1200, height: 630, alt: "SAP PP/QM Course in Nagpur (S/4HANA)" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SAP PP/QM Course in Nagpur — Production and Quality",
-    description: "SAP PP/QM course in Nagpur: BOMs, routings, MRP, production orders and quality inspection on live S/4HANA. A standalone module at ₹49,999, all-inclusive.",
+    title: "SAP PP/QM Course in Nagpur (S/4HANA)",
+    description: "SAP PP/QM course in Nagpur covering BOMs, routings, MRP, production orders & quality inspection on live S/4HANA. Standalone module at ₹49,999.",
     images: ["/og/sap-course.jpg"],
   },
 };

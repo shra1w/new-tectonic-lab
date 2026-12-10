@@ -28,9 +28,8 @@ const breadcrumbs = [
   { name: "About", href: "/aboutus" },
 ];
 
-const TITLE = "About TECHTONIC LAB — IT Training Institute in Nagpur";
-const DESC =
-  "TECHTONIC LAB is a Nagpur-based IT training institute offering job-ready courses in Data Analytics, Data Science and SAP for students, graduates and working professionals.";
+const TITLE = "About Techtonic Lab — IT Institute Nagpur";
+const DESC = "Techtonic Lab is a Nagpur IT training institute delivering hands-on Data Analytics, Data Science & SAP S/4HANA programs for graduates and professionals.";
 
 const ICONS = {
   publish: LuEye,
@@ -241,6 +240,7 @@ export default function AboutPage() {
               <article key={o.id} className="card flex h-full flex-col overflow-hidden">
                 <ImageSlot
                   src={o.imagePath}
+                  alt={`TECHTONIC LAB ${o.label} campus in ${o.area}, Nagpur`}
                   id={i === 0 ? "IMG-03" : "IMG-04"}
                   className="aspect-[16/9] w-full"
                   rounded="rounded-none"

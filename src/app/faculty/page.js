@@ -17,9 +17,8 @@ const breadcrumbs = [
   { name: "Faculty", href: "/faculty" },
 ];
 
-const TITLE = "Meet the Faculty at TECHTONIC LAB, Nagpur";
-const DESC =
-  "The TECHTONIC LAB faculty — industry professionals teaching Data Analytics, Data Science and SAP courses in Nagpur, with hands-on experience each, led by directors Rupali Wankhede and Dnyaneshwari Lanjewar.";
+const TITLE = "Meet Our Nagpur IT & SAP Faculty";
+const DESC = "Learn from industry practitioners teaching Data Analytics, Data Science & SAP in Nagpur, led by directors Rupali Wankhede and Dnyaneshwari Lanjewar.";
 
 export const metadata = {
   title: TITLE,
